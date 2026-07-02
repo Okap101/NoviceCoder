@@ -12,7 +12,7 @@ export default function Welcome() {
     <View style={styles.container} testID="welcome-screen">
       <ImageBackground
         source={{
-          uri: "https://images.unsplash.com/photo-1567990989224-6441e1483ac8?w=1400",
+          uri: "https://images.unsplash.com/photo-1592599457454-e6ace3370314?w=1400",
         }}
         style={styles.hero}
         resizeMode="cover"
