@@ -1,0 +1,207 @@
+{
+  "project_name": "Choublak",
+  "platform": "Expo React Native",
+  "theme": "Light",
+  "archetype": "Archetype 1 (Organic & Earthy) mixed with Archetype 3 (Pastel & Soft)",
+  "brand": {
+    "mission": "Help Haitian Americans build meaningful romantic relationships through a platform that genuinely understands Haitian culture.",
+    "tagline": "Choublak \u2014 Find Your Bloom.",
+    "personality": "Warm, playful, confident, authentic, welcoming, community-first.",
+    "anti_patterns": [
+      "Corporate",
+      "Luxury",
+      "Silicon Valley generic",
+      "Palm trees",
+      "Haitian flag palette (Blue/Red blocks)",
+      "Passport stamps",
+      "Caribbean clich\u00e9s",
+      "Exotic visuals"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "hex": "#D93846",
+      "name": "Hibiscus Red",
+      "usage": "Primary buttons, active states, key branding moments, heart/like icons."
+    },
+    "secondary": {
+      "hex": "#F4A3B4",
+      "name": "Soft Hibiscus Pink",
+      "usage": "Backgrounds, subtle highlights, conversational bubbles, progress bars."
+    },
+    "accent": {
+      "hex": "#1B4D3E",
+      "name": "Deep Tropical Green",
+      "usage": "Headings typography, secondary buttons, success states, subtle borders."
+    },
+    "background": {
+      "hex": "#FDFBF7",
+      "name": "Warm White",
+      "usage": "Primary app background, default screen surface."
+    },
+    "surface": {
+      "hex": "#F4F0E6",
+      "name": "Cream",
+      "usage": "Cards, input fields, bottom sheets, Konbit board items, unselected pills."
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#4A4A4A",
+      "inverse": "#FFFFFF",
+      "accent": "#1B4D3E"
+    }
+  },
+  "typography": {
+    "primary_font": "Outfit",
+    "secondary_font": "Nunito",
+    "scale": {
+      "h1": {
+        "fontSize": 36,
+        "fontWeight": "800",
+        "letterSpacing": -0.5,
+        "lineHeight": 42,
+        "fontFamily": "Outfit"
+      },
+      "h2": {
+        "fontSize": 28,
+        "fontWeight": "700",
+        "letterSpacing": -0.3,
+        "lineHeight": 34,
+        "fontFamily": "Outfit"
+      },
+      "h3": {
+        "fontSize": 22,
+        "fontWeight": "600",
+        "letterSpacing": 0,
+        "lineHeight": 28,
+        "fontFamily": "Outfit"
+      },
+      "body_large": {
+        "fontSize": 18,
+        "fontWeight": "500",
+        "letterSpacing": 0,
+        "lineHeight": 26,
+        "fontFamily": "Nunito"
+      },
+      "body": {
+        "fontSize": 16,
+        "fontWeight": "400",
+        "letterSpacing": 0,
+        "lineHeight": 24,
+        "fontFamily": "Nunito"
+      },
+      "small": {
+        "fontSize": 14,
+        "fontWeight": "400",
+        "letterSpacing": 0,
+        "lineHeight": 20,
+        "fontFamily": "Nunito"
+      },
+      "overline": {
+        "fontSize": 12,
+        "fontWeight": "700",
+        "letterSpacing": 1.2,
+        "lineHeight": 16,
+        "textTransform": "uppercase",
+        "fontFamily": "Nunito"
+      }
+    },
+    "rules": "Avoid Inter. Use Outfit for all headings to provide a modern, warm, and confident feel. Use Nunito for body text to ensure readability with a soft, humanistic touch."
+  },
+  "spacing_and_layout": {
+    "container_padding": 24,
+    "element_gap": 16,
+    "section_gap": 32,
+    "border_radius": {
+      "small": 8,
+      "medium": 16,
+      "large": 24,
+      "xlarge": 32,
+      "pill": 9999
+    },
+    "shadows": {
+      "soft": "0px 4px 20px rgba(27, 77, 62, 0.05)",
+      "medium": "0px 8px 30px rgba(27, 77, 62, 0.08)"
+    },
+    "principles": "Simple, human, soft. Rounded corners everywhere (no sharp 90-degree angles). Natural gradients and comfortable spacing to give elements breathing room."
+  },
+  "motion": {
+    "philosophy": "Animations should resemble flowers blooming, leaves swaying, and subtle growth\u2014not flashy, generic digital effects.",
+    "patterns": {
+      "screen_transition": "Fade in with a slight upward drift (like a growing plant).",
+      "button_press": "Soft scale down (0.95) and gentle release using a spring animation.",
+      "match_modal": "Bloom effect: scales up from center with a slight overshoot (spring physics).",
+      "loading": "Pulsing soft hibiscus pink, resembling a heartbeat or blooming flower."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "Background: Hibiscus Red. Text: White. Radius: Pill (9999px). No border. Soft shadow.",
+      "secondary": "Background: Cream. Text: Deep Tropical Green. Radius: Pill. No border.",
+      "outline": "Background: Transparent. Border: 2px solid Deep Tropical Green. Text: Deep Tropical Green. Radius: Pill."
+    },
+    "inputs": {
+      "text_field": "Background: Cream. Border: none. Radius: 16px. Padding: 16px. Placeholder text: #4A4A4A at 60% opacity.",
+      "focused_state": "Add 2px solid Soft Hibiscus Pink border."
+    },
+    "cards": {
+      "base": "Background: White or Cream. Radius: 24px. Shadow: Soft. Padding: 20px."
+    },
+    "pills": {
+      "unselected": "Background: Cream. Text: #1A1A1A. Radius: Pill.",
+      "selected": "Background: Deep Tropical Green. Text: White. Radius: Pill. Icon: optional check or hibiscus."
+    }
+  },
+  "screens": {
+    "onboarding": {
+      "layout": "Full-screen hero image with a dark gradient overlay at the bottom. H1 heading 'Find Your Bloom'. Primary 'Get Started' button anchored to the bottom. Uses the soft focus hibiscus image.",
+      "actions": ["Sign Up", "Log In with Google"]
+    },
+    "cultural_profile_setup": {
+      "layout": "Paginated flow. Top progress bar resembling a growing stem. Clean typography. Large, tap-friendly pill selectors for generation, language, and interests.",
+      "categories": [
+        "Generation (Born in Haiti, 1st Gen, etc.)",
+        "Languages (Krey\u00f2l, French, English)",
+        "Interests (Compas, Konpa, Rara, Rab\u00f2day, Zouk, Gospel, Afrobeats, Hip-Hop, Books, Food, Travel, Carnival, Soccer, Professional networking)"
+      ]
+    },
+    "discover_swipe": {
+      "layout": "Tinder-style deck but with a premium, soft feel. Cards take up 85% of screen height. Bottom 30% of card has a rich natural gradient (black/transparent) to make white text readable. Shows Name, Age, Generation, and top 2 Cultural Interests.",
+      "actions": "Pass (Soft gray 'X' icon with circular Cream background), Like (Hibiscus Red flower icon with White circular background). Undo button smaller and above the main actions."
+    },
+    "matches_and_chat": {
+      "layout": "Top section: Horizontal scroll of 'New Blooms' (matches) showing circular avatars with a soft pink ring for unread. Bottom section: Vertical list of conversations. Chat interface uses Soft Hibiscus Pink bubbles for the user, Cream for the match."
+    },
+    "konbit_boards": {
+      "layout": "Community events feed. Vertical scroll of wide cards. Each card features an event image, title, date (in Deep Tropical Green), and location. Tags for event type (e.g., 'Konpa Night', 'Cookout')."
+    }
+  },
+  "testing": {
+    "attributes": "All interactive and key informational elements MUST include a 'data-testid' attribute in kebab-case based on role. e.g., data-testid='login-button', data-testid='interest-pill-konpa'."
+  },
+  "images": {
+    "hero_onboarding": {
+      "url": "https://images.unsplash.com/photo-1567990989224-6441e1483ac8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxoaWJpc2N1cyUyMGZsb3dlciUyMHNvZnQlMjBmb2N1c3xlbnwwfHx8fDE3ODI5Nzk0MTN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Red hibiscus flower in soft focus, representing the brand name 'Choublak' and conveying warmth and blooming."
+    },
+    "community_success": {
+      "url": "https://images.unsplash.com/photo-1592599457454-e6ace3370314?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxibGFjayUyMGNvdXBsZSUyMGxhdWdoaW5nJTIwd2FybXxlbnwwfHx8fDE3ODI5Nzk0MTN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Black couple laughing warmly. Use for match success state, empty states, or onboarding trust screens."
+    },
+    "konbit_events": {
+      "url": "https://images.unsplash.com/photo-1444664361762-afba083a4d77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxibGFjayUyMHBlb3BsZSUyMGdhdGhlcmluZyUyMHdhcm18ZW58MHx8fHwxNzgyOTc5NDEzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "People gathering and dancing warmly during daytime. Use for the Konbit boards empty state or hero banner."
+    },
+    "dummy_profile_1": {
+      "url": "https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxibGFjayUyMHdvbWFuJTIwc21pbGluZyUyMHBvcnRyYWl0fGVufDB8fHx8MTc4Mjk3OTQxM3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Black woman smiling portrait. Use for swipe deck mockups."
+    },
+    "dummy_profile_2": {
+      "url": "https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxibGFjayUyMH1hbiUyMHNtaWxpbmclMjBwb3J0cmFpdHxlbnwwfHx8fDE3ODI5Nzk0MTN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Black man smiling portrait. Use for swipe deck mockups."
+    }
+  },
+  "technical_notes": {
+    "react_native": "Translate CSS rules into React Native StyleSheet objects. Use 'backgroundColor' instead of 'background'. Use absolute pixel values for borders and padding. Avoid box-shadow, use React Native 'shadowColor', 'shadowOffset', 'shadowOpacity', 'shadowRadius' for iOS and 'elevation' for Android."
+  }
+}
