@@ -312,7 +312,7 @@ function EmptyState({ onRefresh }: { onRefresh: () => void }) {
       </View>
       <Text style={styles.emptyTitle}>You&apos;ve seen everyone for now.</Text>
       <Text style={styles.emptySub}>
-        New blooms open every day. Check back soon or explore Konbit events to meet folks IRL.
+        New blooms open every day. Check back soon or explore Events to meet folks IRL.
       </Text>
       <TouchableOpacity style={styles.emptyBtn} onPress={onRefresh} testID="discover-empty-refresh">
         <Text style={styles.emptyBtnText}>Refresh</Text>

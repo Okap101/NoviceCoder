@@ -96,7 +96,7 @@ export default function Konbit() {
     <SafeAreaView style={styles.safe} edges={["top"]}>
       <View style={styles.header}>
         <Text style={styles.title} testID="konbit-title">
-          Konbit Boards
+          Events
         </Text>
         <Text style={styles.subtitle}>Real-world gatherings for the diaspora. Show up, be seen.</Text>
       </View>
